@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Local datasets, downloaded/processed by PyTorch Geometric.
+/data/
+
+# Generated experiment results, checkpoints, and plots.
+/outputs*/
+
+# Presentation files are not part of the source-code repository.
+*.pptx
+*.pdf
